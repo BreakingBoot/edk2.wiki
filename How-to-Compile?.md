@@ -1,6 +1,6 @@
 The first thing to do is make sure you have some of the necessary tools to compile it:
 ```
-sudo apt install acpica-tools gcc-aarch64-linux-gnu python3-distutils uuid-dev
+sudo apt install acpica-tools gcc-aarch64-linux-gnu python3-distutils uuid-dev nasm
 ```
 
 Now, create the source directory where you want to store it:
